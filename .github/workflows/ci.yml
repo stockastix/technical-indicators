@@ -10,7 +10,7 @@ jobs:
   build:
     strategy:
       matrix:
-        node-version: [18.x]
+        node-version: [26.x]
         os: [ubuntu-latest]
 
     runs-on: ${{ matrix.os }}
